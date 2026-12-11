@@ -1,0 +1,6 @@
+{
+  "name": "No More Broker",
+  "description": "Direct owner-to-client real estate platform for finding homes and listing properties with zero brokerage fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
